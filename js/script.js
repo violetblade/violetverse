@@ -431,6 +431,7 @@ function translateWord(word) {
 		mia_lucina: "💕 Mia/Lucina",
 		ayra_altina: "💕 Ayra/Altina",
 		alcryst_lapis: "💕 Alcryst/Lapis",
+		lyn_azura: "💕 Lyn/Azura",
 		kloe_rixia: "💕 Kloe/Rixia",
 		ilsa_heles: "💕 Ilsa/Heles",
 		neku_shiki: "💕 Neku/Shiki",

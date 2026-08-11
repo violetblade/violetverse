@@ -10,7 +10,7 @@
 			desc: "Do not delete this. You can use this to set the order the tags show up in the dropdown.",
 			quote: "Placeholder Quote",
 			date_str: "Beginning of Time",
-			tags: ["sfw", "nsfw", "gifts_received", "gifts_given","male_robin_lucina", "female_robin_lucina", "shamir_kiria", "ike_mia", "mia_lucina", "larcei_morgan", "ayra_altina", "alcryst_lapis", "kloe_rixia", "ilsa_heles", "neku_shiki", "other_ships", "solo", "mmd", "fe",
+			tags: ["sfw", "nsfw", "gifts_received", "gifts_given","male_robin_lucina", "female_robin_lucina", "shamir_kiria", "ike_mia", "mia_lucina", "larcei_morgan", "ayra_altina", "alcryst_lapis", "lyn_azura", "kloe_rixia", "ilsa_heles", "neku_shiki", "other_ships", "solo", "mmd", "fe",
 					"non_fe", "pokemon", "granblue", "trails", "twewy", "tomodachi_life"],
 			hidden: true
 		},
@@ -321,7 +321,7 @@
 			desc: "As the guest representatives for their respective tribes, Lyn and Azura make sure to have...fruitful negotiations. Using Lyn's Flame Tribe alt and Azura's Hatari tribe alt.",
 			quote: "My goodness Lyn, has my outfit gotten you this ravenous?",
 			date_str: "Oct 2022",
-			tags: ["nsfw", "fe", "other_ships"],
+			tags: ["nsfw", "fe", "lyn_azura"],
 			hidden: false
 		},
 		{
@@ -532,12 +532,12 @@
 			hidden: false
 		},		
 		{
-			//Aegis_Asu | Kloe/Rixia | A Kiss to the Hand
+			//Astral | Kloe/Rixia | A Kiss to the Hand
 			src: ["https://cdn.imgchest.com/files/46acqe8n287.jpg"],
 			thumbnail: "https://cdn.imgchest.com/files/yq9c3nxb224.png",
 			title: "Her Usual Greeting",
-			artist: "Aegis_Asu",
-			artist_url: "https://x.com/Aegis_Asu",
+			artist: "Astral",
+			artist_url: "https://bsky.app/profile/astralblooming.bsky.social",
 			art_url: null,
 			desc: "A kiss to the hand is Rixia's favorite greeting to Kloe.",
 			quote: "It's good to see you again, my princess.",
@@ -644,12 +644,12 @@
 			hidden: false
 		},		
 		{
-			// Asu | Kloe/Rixia | Violet Brides
+			// Astral | Kloe/Rixia | Violet Brides
 			src: ["https://cdn.imgchest.com/files/7pjcqolnmx7.jpg"],
 			thumbnail: "https://cdn.imgchest.com/files/y2pckrmqan7.png",
 			title: "Violet Brides",
-			artist: "Aegis_Asu",
-			artist_url: "https://x.com/Aegis_Asu",
+			artist: "Astral",
+			artist_url: "https://bsky.app/profile/astralblooming.bsky.social",
 			art_url: null,
 			desc: "Rixia becomes the Queen Consort to Liberl. Featuring both Kloe and Rixia's wedding costumes.",
 			quote: "From the day we met, you’ve only given me joy and love, and I want to return that to you tenfold, for the rest of our lives.",
@@ -714,12 +714,12 @@
 			hidden: false
 		},		
 		{
-			//Asu | Shamir/Kiria | Stellar Grace
+			//Astral | Shamir/Kiria | Stellar Grace
  			src: ["https://cdn.imgchest.com/files/45xcvwb6la7.png"],
 			thumbnail: "https://cdn.imgchest.com/files/4gdcxrgd6z4.png",
 			title: "Good Luck Kiss",
-			artist: "Aegis_Asu",
-			artist_url: "https://x.com/Aegis_Asu",
+			artist: "Astral",
+			artist_url: "https://bsky.app/profile/astralblooming.bsky.social",
 			art_url: null,
 			desc: "Shamir giving Kiria a kiss before the idol goes on stage. Featuring Kiria's Stellar Grace costume and Suit Shamir.",
 			quote: "A good luck kiss? I don't know if you'll need luck, but a kiss I can do.",
@@ -909,12 +909,12 @@
 			hidden: false
 		},		
 		{
-			//Aegis_Asu | M!Robin/Lucina | Jibun Wo
+			//Astral | M!Robin/Lucina | Jibun Wo
 			src: ["https://cdn.imgchest.com/files/49zc2ojen8y.png"],
 			thumbnail: "https://cdn.imgchest.com/files/49zc2ojemky.png",
 			title: "Colors",
-			artist: "Aegis_Asu",
-			artist_url: "https://x.com/Aegis_Asu",
+			artist: "Astral",
+			artist_url: "https://bsky.app/profile/astralblooming.bsky.social",
 			art_url: null,
 			desc: "Robin and Lucina dressed up as Lelouch and Kallen from Code Geass.",
 			quote: "The only ones that should kill, are those prepared to be killed...or something along those lines.",
@@ -1133,12 +1133,12 @@
 			hidden: false
 		},
 		{
-			//Aegis Asu | Creidne/Mo-Mo | Not a Substitute
+			//Astral | Creidne/Mo-Mo | Not a Substitute
 			src: ["https://cdn.imgchest.com/files/yrgcnax2rd4.jpg"],
 			thumbnail: "https://cdn.imgchest.com/files/yq9c32kjrm4.png",
 			title: "Not a Substitute",
-			artist: "Aegis Asu",
-			artist_url: "https://x.com/Aegis_Asu2",
+			artist: "Astral",
+			artist_url: "https://bsky.app/profile/astralblooming.bsky.social",
 			art_url: null,
 			desc: "Creidne and Mo-Mo sharing a kiss.",
 			quote: "You seem a bit grumpy today, Mo-Mo. I've got just the thing to cheer you up though.",
@@ -1353,7 +1353,7 @@
 			desc: "Lyn getting sandwiched by Eliwood and Azura and getting a little bit of love.",
 			quote: "Alright you two, I've just had a...weird dream, and need you guys to take my mind off of it.",
 			date_str: "September 2025",
-			tags: ["sfw", "other_ships", "fe"],
+			tags: ["sfw", "other_ships", "lyn_azura", "fe"],
 			hidden: false
 		},
 		{
@@ -1413,12 +1413,12 @@
 			hidden: false
 		},
 		{
-			//Asu | Catgrid Maids | Maid for the Whitewings
+			//Astral | Catgrid Maids | Maid for the Whitewings
 			src: ["https://cdn.imgchest.com/files/e4502f4fbe07.jpg"],
 			thumbnail: "https://cdn.imgchest.com/files/e1c49fe4ec0e.png",
 			title: "Maid for the Whitewings",
-			artist: "Aegis_Asu",
-			artist_url: "https://x.com/Aegis_Asu",
+			artist: "Astral",
+			artist_url: "https://bsky.app/profile/astralblooming.bsky.social",
 			art_url: null,
 			desc: "Catria takes a great interest in Princess Minerva's newest maid.",
 			quote: "You said you'd do <em>anything</em> to get into the Whitewings, right?",
@@ -1592,6 +1592,76 @@
 			quote: "Who'd knew Lapis would get like <em>this</em> when I said her swimsuit was cute..'",
 			date_str: "July 2026",
 			tags: ["sfw", "fe", "alcryst_lapis"],
+			hidden: false
+		},
+		{
+			//Argilla | Shamir/Kiria | Unobstructed
+			src: ["https://cdn.imgchest.com/files/78afcf06d430.png"],
+			thumbnail: "https://cdn.imgchest.com/files/d481057a0363.png",
+			title: "Give Me!!",
+			artist: "argilla",
+			artist_url: "https://x.com/babykatafan",
+			art_url: null,
+			desc: "Tsubasa had to call in sick that day, but Kiria had a replacement for the performance easily available.",
+			quote: "Looking cute, Shamir",
+			date_str: "July 2026",
+			tags: ["sfw", "fe", "shamir_kiria"],
+			hidden: false
+		},
+		{
+			//Astral | Dorothea/Eleanora | A True Rivalry
+			src: ["https://cdn.imgchest.com/files/ec1fb72063cd.jpg"],
+			thumbnail: "https://cdn.imgchest.com/files/842218900a3b.png",
+			title: "A True Rivalry",
+			artist: "Astral",
+			artist_url: "https://bsky.app/profile/astralblooming.bsky.social",
+			art_url: "https://bsky.app/profile/astralblooming.bsky.social/post/3mrv2jsvm6k2a",
+			desc: "Eleonora and Dorothea are rivals, so naturally they do things that rivals do. They practice to surpass one another, compete over starring roles, have kiss scenes together-.",
+			quote: "You're not going to hold me back Dorothea. We're practicing this kiss scene until we get it perfect",
+			date_str: "July 2026",
+			tags: ["sfw", "fe", "other_ships"],
+			hidden: false
+		},
+		{
+			//Halki | Lyn/Azura | Illian Nights
+			src: ["https://cdn.imgchest.com/files/6e756b46293f.png", "https://cdn.imgchest.com/files/9e175c9aa4ee.png"],
+			thumbnail: "https://cdn.imgchest.com/files/482b92f1bc45.png",
+			title: "Illian Nights",
+			artist: "Halki",
+			artist_url: "https://skeb.jp/@nm_cco",
+			art_url: null,
+			desc: "Azura knew Lyn had a particular fondness towards Ilian pegasus knights, so she put on the uniform to tease her. Worked out a bit too well (not that she's complaining)...",
+			quote: "You wore that for me? I guess I better show you my appreciation...",
+			date_str: "Aug 2026",
+			tags: ["nsfw", "fe", "lyn_azura"],
+			hidden: false
+		},
+		{
+			//B_PearlWhite | M!Robin/Lucina | Gentle Hot Springs
+			src: ["https://cdn.imgchest.com/files/319182be7345.png"],
+			thumbnail: "https://cdn.imgchest.com/files/fc430b8e1b45.png",
+			title: "Gentle Hot Springs",
+			artist: "B_PearlWhite",
+			artist_url: "https://skeb.jp/@B_PearlWhite",
+			art_url: "https://x.com/B_PearlWhite/status/2085677742193094879",
+			desc: "Male Robin and Lucina gently relaxing by the hot springs",
+			quote: "I don't say it nearly enough... But I love you with all my heart.",
+			date_str: "Aug 2026",
+			tags: ["sfw", "fe", "male_robin_lucina"],
+			hidden: false
+		},
+		{
+			//fusenryo2 | F!Robin/Lucina | Hot Hot Springs
+			src: ["https://cdn.imgchest.com/files/e21b0836b0bb.png"],
+			thumbnail: "https://cdn.imgchest.com/files/d7a20e5806d3.png",
+			title: "Hot Hot Springs",
+			artist: "Fusenryo2",
+			artist_url: "https://skeb.jp/@fusenryo2",
+			art_url: null,
+			desc: "Robin leads Lucina away from the others for some alone time. The perks of both being on the Hot Springs Banner",
+			quote: "Come Lucina, I'll show you how to fully enjoy the hot springs...",
+			date_str: "Aug 2026",
+			tags: ["sfw", "fe", "female_robin_lucina"],
 			hidden: false
 		},
 		{
