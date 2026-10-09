@@ -1665,6 +1665,90 @@
 			hidden: false
 		},
 		{
+			//DeebyFeeby | Morgan/Larcei | Cuddles Demanded
+			src: ["https://cdn.imgchest.com/files/e5bab254576a.png"],
+			thumbnail: "https://cdn.imgchest.com/files/6d816e793f92.png",
+			title: "Cuddles Demanded",
+			artist: "DeebyFeeby",
+			artist_url: "https://bsky.app/profile/deebyfeeby.bsky.social",
+			art_url: "https://bsky.app/profile/deebyfeeby.bsky.social/post/3muwweyhix22r",
+			desc: "Morgan and Larcei cuddling in fits from NEO TWEWY. Morgan is in the Mr. Mew hoodie while Larcei is rocking Jupiter of the Monkey.",
+			quote: "I demand cuddles!",
+			date_str: "Sep 2026",
+			tags: ["sfw", "fe", ",larcei_morgan", "twewy"],
+			hidden: false
+		},
+		{
+			//Motoi | Ayra/Altina | A Productive Beach Day
+			src: ["https://cdn.imgchest.com/files/0966b7e50f27.png"],
+			thumbnail: "https://cdn.imgchest.com/files/5f0ac129d800.png",
+			title: "A Productive Beach Day",
+			artist: "Motoiwork",
+			artist_url: "https://skeb.jp/@motoiwork",
+			art_url: null,
+			desc: "Ayra and Altina having a very nice day at the beach.",
+			quote: "Always losing your composure around me, Ayra...",
+			date_str: "Sep 2026",
+			tags: ["sfw", "fe", "ayra_altina"],
+			hidden: false
+		},
+		{
+			//Rin | Shamir/Kiria | Fated Meeting
+			src: ["https://cdn.imgchest.com/files/08294f076cbd.png"],
+			thumbnail: "https://cdn.imgchest.com/files/b15bb446d9fe.png",
+			title: "Violet Swap",
+			artist: "TwiliRin",
+			artist_url: "https://bsky.app/profile/did:plc:5abwiczoddn222iwg4nbgmzj",
+			art_url: null,
+			desc: "When you decide to try on your girlfriend's fit and find out she had the same idea.",
+			quote: "...So that's how it looks.",
+			date_str: "Sep 2026",
+			tags: ["sfw", "trails", "kloe_rixia"],
+			hidden: false
+		},
+		{
+			//Wwitchi | Shamir/Kiria | Sacae and Plegia
+			src: ["https://cdn.imgchest.com/files/d15853c9d224.png"],
+			thumbnail: "https://cdn.imgchest.com/files/457ea7c53b8a.png",
+			title: "Sacae and Plegia",
+			artist: "Wwitchi",
+			artist_url: "https://x.com/wwitchii_",
+			art_url: null,
+			desc: "Shamir in her Sacae fit charming Kiria in Tharja's outfit. Shamir's new alt blindsided me on FW's release day so I had to comm this real quick.",
+			quote: "Such a charmer...",
+			date_str: "Sep 2026",
+			tags: ["sfw", "fe", "shamir_kiria"],
+			hidden: false
+		},
+		{
+			//yukimakingart | Shamir/Kiria | Dance Practice
+			src: ["https://cdn.imgchest.com/files/133b2c10629f.png"],
+			thumbnail: "https://cdn.imgchest.com/files/961e581f82d7.png",
+			title: "Dance Practice",
+			artist: "yukimakingart",
+			artist_url: "https://vgen.co/yukimakingart",
+			art_url: null,
+			desc: "Shamir is still learning the choreo, so Kiria makes sure to give her a reward for each step of progress.",
+			quote: "Excellent job Shamir, now before we learn the next part...",
+			date_str: "Oct 2026",
+			tags: ["sfw", "fe", "shamir_kiria"],
+			hidden: false
+		},
+		{
+			//ScruffyTurtles | Shamir/Kiria | A Very Shamiria Wedding
+			src: ["https://cdn.imgchest.com/files/3f6152c1b29d.png"],
+			thumbnail: "https://cdn.imgchest.com/files/45da36dda053.png",
+			title: "A Very Shamiria Wedding",
+			artist: "ScruffyTurtles",
+			artist_url: "https://x.com/ScruffyTurtles",
+			art_url: null,
+			desc: "After going through all of their respective outfits, wedding attire seemed like the proper conclusion.",
+			quote: "I do.",
+			date_str: "Sep 2026",
+			tags: ["sfw", "fe", "shamir_kiria"],
+			hidden: false
+		},
+		{
 			//
 			src: [""],
 			thumbnail: "",
