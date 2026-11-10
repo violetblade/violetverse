@@ -1675,7 +1675,7 @@
 			desc: "Morgan and Larcei cuddling in fits from NEO TWEWY. Morgan is in the Mr. Mew hoodie while Larcei is rocking Jupiter of the Monkey.",
 			quote: "I demand cuddles!",
 			date_str: "Sep 2026",
-			tags: ["sfw", "fe", ",larcei_morgan", "twewy"],
+			tags: ["sfw", "fe", "larcei_morgan", "twewy"],
 			hidden: false
 		},
 		{
@@ -1746,6 +1746,48 @@
 			quote: "I do.",
 			date_str: "Sep 2026",
 			tags: ["sfw", "fe", "shamir_kiria"],
+			hidden: false
+		},
+		{
+			//Daikikin | Neku/Shiki | Perfect Reunion
+			src: ["https://cdn.imgchest.com/files/bc7ed326c5cb.png"],
+			thumbnail: "https://cdn.imgchest.com/files/3d2819c52683.png",
+			title: "Perfect Reunion",
+			artist: "Daikikin",
+			artist_url: "https://skeb.jp/@Daikikin",
+			art_url: null,
+			desc: "Shiki knows just how to make her reunion with Neku perfect.",
+			quote: "We have so much lost time to make up for...",
+			date_str: "Oct 2026",
+			tags: ["nsfw", "non_fe", "neku_shiki"],
+			hidden: false
+		},	
+		{
+			//fusenryo2 | Eshmel/Hong Hua | An allowance for love
+			src: ["https://cdn.imgchest.com/files/d0a20598404e.png"],
+			thumbnail: "https://cdn.imgchest.com/files/912aa9c56767.png",
+			title: "An Allowance for Love",
+			artist: "Fusenryo2",
+			artist_url: "https://skeb.jp/@fusenryo2",
+			art_url: null,
+			desc: "Eshmel and Hong Hua doing what they should've done for their S-Support.",
+			quote: "I never thought I'd allow myself to love again...",
+			date_str: "Nov 2026",
+			tags: ["sfw", "fe", "other_ships"],
+			hidden: false
+		},
+		{
+			//fusenryo2 | Dante/Nydine | Important Research
+			src: ["https://cdn.imgchest.com/files/c971736b0460.png"],
+			thumbnail: "https://cdn.imgchest.com/files/96ab873551b0.png",
+			title: "Important Research",
+			artist: "Fusenryo2",
+			artist_url: "https://skeb.jp/@fusenryo2",
+			art_url: null,
+			desc: "Dante needs to do hands on research to portray passionate love on the stage in a way that surpasses her previous works. Nydine is happy to have been asked to help.",
+			quote: "My muse...how wonderful you are...",
+			date_str: "Nov 2026",
+			tags: ["sfw", "fe", "other_ships"],
 			hidden: false
 		},
 		{
