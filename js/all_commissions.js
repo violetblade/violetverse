@@ -1791,6 +1791,76 @@
 			hidden: false
 		},
 		{
+			//Redkite | Ilsa/Heles | Erune Hot Springs
+			src: ["https://cdn.imgchest.com/files/eb47b423e0ae.png"],
+			thumbnail: "https://cdn.imgchest.com/files/a3de739a055e.png",
+			title: "Erune Hot Springs",
+			artist: "RedKite",
+			artist_url: "https://x.com/RedKite333",
+			art_url: "https://x.com/RedKite333/status/2121836179364704572",
+			desc: "After weeks of getting teased by Heles, Ilsa finally corners her in the hot springs.",
+			quote: "I've finally got you where I want you, Heles...",
+			date_str: "Nov 2026",
+			tags: ["nsfw", "non_fe", "granblue"],
+			hidden: false
+		},
+		{
+			//fusenryo2 | Shamir/Kiria | Treating her right
+			src: ["https://cdn.imgchest.com/files/99c7d17b8b25.png"],
+			thumbnail: "https://cdn.imgchest.com/files/3b99a98c8595.png",
+			title: "Treating Her Right",
+			artist: "fusenryo2",
+			artist_url: "https://skeb.jp/@fusenryo2",
+			art_url: null,
+			desc: "Kiria giving Shamir the strap as a reward for all her hard work. A collab with <strong><a href='https://bsky.app/profile/exaltedbrand.bsky.social'>Eeby</a></strong>.",
+			quote: "You work so hard Shamir. Let me treat you for once.",
+			date_str: "Dec 2026",
+			tags: ["nsfw", "fe", "shamir_kiria"],
+			hidden: false
+		},
+		{
+			//Fusenryo2 | Djeeta/Zeta | Good show
+			src: ["https://cdn.imgchest.com/files/bbaf0aa4f052.png"],
+			thumbnail: "https://cdn.imgchest.com/files/5f489f4faa47.png",
+			title: "Good Show",
+			artist: "fusenryo2",
+			artist_url: "https://skeb.jp/@fusenryo2",
+			art_url: null,
+			desc: "After her first successful performance of her song Thermite, Zeta gets rewarded by Djeeta.",
+			quote: "As much as I love you singing Zeta, I think I love you screaming for me just a bit more...",
+			date_str: "Dec 2026",
+			tags: ["nsfw", "non_fe", "granblue"],
+			hidden: false
+		},
+		{
+			//motoiwork | Ephraim/Elincia | Envoy's kiss
+			src: ["https://cdn.imgchest.com/files/9d7c7e25cafe.png"],
+			thumbnail: "https://cdn.imgchest.com/files/83deb411b433.png",
+			title: "Envoy's Kiss",
+			artist: "Motoiwork",
+			artist_url: "https://skeb.jp/@motoiwork",
+			art_url: null,
+			desc: "Winter's Envoys celebrate Elincia's first year with a kiss.",
+			quote: "It's time for your gift, Elincia...",
+			date_str: "Dec 2026",
+			tags: ["sfw", "fe", "other_ships"],
+			hidden: false
+		},
+		{
+			//Wwitchii | Ike/Mia | Good Luck Kiss
+			src: ["https://cdn.imgchest.com/files/a0fe15324b31.png"],
+			thumbnail: "https://cdn.imgchest.com/files/a44b7738deda.png",
+			title: "Good Luck Kiss",
+			artist: "Wwitchii",
+			artist_url: "https://x.com/wwitchii_",
+			art_url: null,
+			desc: "Before her game at the sports festival, Mia goes to ask Ike for a good luck kiss. Though she may have forgotten about the 'ask' part...",
+			quote: "I'll get even more kisses when I win, right?",
+			date_str: "Dec 2026",
+			tags: ["sfw", "fe", "ike_mia"],
+			hidden: false
+		},
+		{
 			//
 			src: [""],
 			thumbnail: "",
